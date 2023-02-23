@@ -1,6 +1,21 @@
-commit convention
-github 커밋 메세지에 표준화된 이모지를 사용하여 커밋의 목적과 의도를 시각적으로 보여 가독성을 올리기 위함
+# commit convention
 
+- Feat : ✨ 새로운 기능 추가
+- Fix : 🐛 버그 수정
+- Docs : 📝 문서 수정
+- Design : 💄 css 등 사용자 ui 디자인 변경
+- !HOTFIX : 🚑 급하게 치명적인 버그를 고쳐야 하는 경우
+- Style : 🎨 코드 포맷팅, 세미콜론 누락, 코드 변경이 없는 경우
+- Refactor : ♻️ 코드 리펙토링
+- Test : ✅ 테스트 코드, 리펙토링 테스트 코드 추가
+- Chore : 🧹 빌드 업무 수정, 패키지 매니저 수정
+- Rename : 🚚 파일 혹은 폴더명을 수정하거나 옮기는 작업만인 경우
+- Remove : 🔧 사용하지 않는 파일 혹은 폴더를 삭제하는 경우
+
+* 추후에 더 자세한 커밋 컨벤션을 작성 해 볼 예정
+
+## Gitmoji
+### github 커밋 메세지에 표준화된 이모지를 사용하여 커밋의 목적과 의도를 시각적으로 보여 가독성을 올리기 위함> > 
 - 🎨 코드의 구조/형태 개선
 - ⚡️ 성능 개선
 - 🔥 코드/파일 삭제
@@ -36,6 +51,9 @@ github 커밋 메세지에 표준화된 이모지를 사용하여 커밋의 목�
 - 🔊 로그 추가/수정
 - 🙈 .gitignore 추가/수정
 
+* 추가
+- 🧹 chore 자잘한 것들 수정
 
-📖 Reference
+
+## 📖 Reference
 [Gitmoji](https://github.com/carloscuesta/gitmoji)
